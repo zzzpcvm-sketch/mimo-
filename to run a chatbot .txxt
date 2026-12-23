@@ -1,0 +1,11 @@
+Run these commands in PowerShell from the project folder:
+cd C:\Users\sorah\Desktop\pdf_mimo_v26_rag_assistant
+.\.venv\Scripts\Activate.ps1
+ollama serve
+
+Open a second terminal:
+cd C:\Users\sorah\Desktop\pdf_mimo_v26_rag_assistant
+.\.venv\Scripts\Activate.ps1
+streamlit run app.py
+Open http://localhost:8501 in your browser.
+
